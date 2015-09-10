@@ -1,1 +1,52 @@
-file specs
+#File Formats
+
+##Pathway File Format
+
+###Format
+First line of the file should contain an integer representing the number of nodes
+
+This should be followed by a section for each of the nodes
+
+The first line of a section should be an integer representing the number of node for that interact with that node including the node itself.
+
+the second line should contain a space separated list of the node names, where the last name is the name of the node the section is representing.
+
+The third line should contain a space separated list of the number of states for each of the nodes in the second line of the section. 
+
+The remaining lines should contain information on the probability of the combination of nodes being in each possible state
+
+| ID | Node 1 State | Node 2 State | Probability |
+|----|---------------|--------------|-------------|
+| 0  | 1 | 1 | P(0) |
+| 1  | 1 | 2 | P(1) |
+| 2  | 1 | 3 | P(2) |
+| 3  | 2 | 1 | P(3) |
+| 4  | 2 | 2 | P(4) |
+| 5  | 2 | 3 | P(5) |
+| 6  | 3 | 1 | P(6) |
+| 7  | 3 | 2 | P(7) |
+| 8  | 3 | 3 | P(8) |
+
+ *Where the sum from P(0) to P(8) equals 1 #### This does not seam to be correct ####
+
+The format general principals should be used to create the final part of the section. This part contains one line for each line of the table, where only the id and probability fields, separated by a space, are placed in the file. The same approach should be used for when generating this part of each section when the number of nodes and states differ from the one in the previous table. 
+
+###Example (First section of example file)
+42
+
+2  
+daf-16 daf-2  
+3 3  
+9  
+
+0 0.000500  
+1 0.000500  
+2 0.999500  
+3 0.000500  
+4 0.999500  
+5 0.000500  
+6 0.999500  
+7 0.000500  
+8 0.000500  
+
+#
