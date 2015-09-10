@@ -1,6 +1,6 @@
 #File Formats
 
-##Pathway File Format
+##Pathway File
 
 ###Format
 First line of the file should contain an integer representing the number of nodes
@@ -49,4 +49,30 @@ daf-16 daf-2
 7 0.000500  
 8 0.000500  
 
-#
+#Observation File
+
+##Format
+
+The first line has an integer representing the number of observations. This should be followed by a section for each of the observations. Each section should start with an integer on the first line representing the number of nodes observed. This should be followed by a line for each nodes. These lines should be in the format "name tab state". 
+
+##Example
+
+4  
+2  
+dbl-1   1  
+plc-3   1  
+4  
+nipi-3 1  
+hsp-3   1  
+dcar-1  1  
+fasn-1  3  
+2  
+daf-16  3  
+sma-3   1  
+3  
+wnk-1   1  
+sta-2   1  
+daf-4   1  
+
+ 
+
