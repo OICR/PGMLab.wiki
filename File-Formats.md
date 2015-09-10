@@ -1,5 +1,27 @@
 #File Formats
 
+##Pairwise Interaction
+
+###Format
+
+This file should contain an integer on the first line representing the number of interations. The second line should be blank. This should be followed by a tab delimited line for each one of the interactions. 
+
+The columns for the interactions should be:  
+
+Column 1: Name of parent node (incoming)
+Column 2: Name of child node (outgoing)
+Column 3: value (1 for positive association or -1 for negative association) 
+Column 4: logic (1 represents "and" 0 represents "or")
+
+###Example
+
+52  
+
+Infection       dcar-1  1       1  
+Injury  dcar-1  1       1  
+...
+
+
 ##Pathway File
 
 ###Format
@@ -49,13 +71,13 @@ daf-16 daf-2
 7 0.000500  
 8 0.000500  
 
-#Observation File
+##Observation File
 
-##Format
+###Format
 
 The first line has an integer representing the number of observations. This should be followed by a section for each of the observations. Each section should start with an integer on the first line representing the number of nodes observed. This should be followed by a line for each nodes. These lines should be in the format "name tab state". 
 
-##Example
+###Example
 
 4  
 2  
@@ -74,5 +96,12 @@ wnk-1   1
 sta-2   1  
 daf-4   1  
 
+#Estimated Parameters
+
+In the same format as the factorgraph files
+
+#Posterior Probabilities
  
+This file contains two tab delimited columns: column one being the name of the node and column two being the nodes probability.
+
 
