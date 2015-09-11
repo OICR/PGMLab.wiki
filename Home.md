@@ -1,3 +1,10 @@
-Welcome to the LibNet wiki!
+Feel free explore our tutorials and wiki pages on the LibNet tool. 
 
-This wiki is the main place to learn more about the LibNet repository
+##Authors 
+
+    Adam Wright  
+    Hossein Radfar  
+
+##Contact
+
+    Feel free to contact us at either awright@oicr.on.ca (Adam Wright) or hradfar@oicr.on.ca (Hossein Radfar). 
