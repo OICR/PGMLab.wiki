@@ -17,3 +17,74 @@ Once the LibNet shared library has been created (net/lib/libnet.so on linux or n
     cd c_interace (from the project's root directory
     make
 
+##Changing pathways
+
+In order to change the pathway you will need to run the following commands:
+
+    cd bin (from the project's root directory)
+    ./generateHash <filepath to your new pathway file>
+    cd ../net
+    make clean; make
+
+##C interface
+
+###Flag based interace
+
+    ./libnetc --help  (to get a list of all the parameters you can set)
+
+The main flags to set are "inifile", "generate-pathway", "inference" and "learning". The inifile flag specifies the file paths to both the input and output files. See the config/example.ini file to see a config file that has already been generated. 
+
+####Example Command
+
+    ./libnetc --inifile=../config/example.ini 
+
+
+
+To use the interactive interface use the following command
+
+    ./libnetc --interactive=../config/example.ini --generate-pathway --learning --inference
+
+This command will perform all three major steps of the analysis with the files specified in the example.ini file.
+
+###Interactive
+
+Interactive mode will guide you through the analysis. You will be prompted to input the paths to both input and output files. 
+
+####Example Session
+<pre>
+Starting Interactive Mode
+>>
+Would you like to generate factorgraph from pairwise interactions [Y/n] y
+
+Gathering information required to generated the factorgraph file from pairwise interactions
+	Enter pairwise interaction filepath (input):  ../test/data1/JE_Network.txt
+	Enter pathway filepath (output):  ../test/data1/JE_Network_FG.txt
+	Enter number of states[default 3]: 
+
+Generating Factorgraph file from pairwise interactions:	../test/data1/JE_Network_FG.txt
+	Factorgragh has been output into the following pathway file: ../test/data1/JE_Network_FG.txt
+	Pathway generation completed
+
+Would you like to perform learning [Y/n] y
+
+Gathering information required to perform learning
+	Enter observed data filepath (input):  ../test/data1/JE_network_dd.txt
+	Enter estimated parameters (output) filepath:  ../test/data1/estimated_parameters.txt
+Would you like to have a log be generated for monitoring progress. If yes the status will be outputted to screen as well. [Y/n]  
+	Enter max number of iterations for expectation maximization [default 400]: 
+	Enter the stop criteria threshold [default 1e-3]: 
+	Enter map flag (1 or 0) [default 1]: 
+Running Learning
+	Estimated Parameters have been written to the following file: ../test/data1/estimated_parameters.txt
+	Learning completed
+
+Would you like to perform inference [Y/n] 
+
+Gathering information required to perform inference
+	Enter posterior probabilities filepath (output):  ../test/data1/posterior_probabilities.txt
+Running Inference
+	Posterior probabilities have been written to the following file: ../test/data1/posterior_probabilities.txt
+	Inference completed
+
+Analysis Complete
+</pre>
