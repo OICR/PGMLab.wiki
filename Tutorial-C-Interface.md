@@ -8,7 +8,7 @@ In order to run the c interface you will first need to run the following command
 
     make (from the project's root directory)  
     cd bin  
-    ./generateHash  <filepath to your pathway file>  
+    ./generateHash  <filepath to your pairwise interaction file>  
     cd ../net  
     make  
 
@@ -22,7 +22,7 @@ Once the LibNet shared library has been created (net/lib/libnet.so on linux or n
 In order to change the pathway you will need to run the following commands:
 
     cd bin (from the project's root directory)
-    ./generateHash <filepath to your new pathway file>
+    ./generateHash <filepath to new pairwise iteration file>
     cd ../net
     make clean; make
 
