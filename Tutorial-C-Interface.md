@@ -42,7 +42,7 @@ The main flags to set are "inifile", "generate-pathway", "inference" and "learni
 
 To use the interactive interface use the following command
 
-    ./libnetc --interactive=../config/example.ini --generate-pathway --learning --inference
+    ./libnetc --interactive
 
 This command will perform all three major steps of the analysis with the files specified in the example.ini file.
 
