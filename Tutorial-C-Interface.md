@@ -17,7 +17,7 @@ Once the LibNet shared library has been created (net/lib/libnet.so on linux or n
     cd c_interace (from the project's root directory
     make
 
-##Changing pathways
+##Generating hash for new pathway
 
 In order to change the pathway you will need to run the following commands:
 
