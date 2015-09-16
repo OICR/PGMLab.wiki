@@ -54,23 +54,23 @@ Interactive mode will guide you through the analysis. You will be prompted to in
 <pre>
 Starting Interactive Mode
 >>
-Would you like to generate factorgraph from pairwise interactions [Y/n] y
+Would you like to generate a logical factorgraph file from pairwise interactions [Y/n] 
 
 Gathering information required to generated the factorgraph file from pairwise interactions
-	Enter pairwise interaction filepath (input):  ../test/data1/JE_Network.txt
-	Enter pathway filepath (output):  ../test/data1/JE_Network_FG.txt
+	Enter pairwise interaction filepath (input):  ../test/data1/JE_Network.txt 
+	Enter logical factorgraph filepath (output):  ../test/data1/JE_Network_FG.txt 
 	Enter number of states[default 3]: 
 
 Generating Factorgraph file from pairwise interactions:	../test/data1/JE_Network_FG.txt
-	Factorgragh has been output into the following pathway file: ../test/data1/JE_Network_FG.txt
-	Pathway generation completed
+	Factorgragh has been output into the following factorgraph file: ../test/data1/JE_Network_FG.txt
+	Factorgraph generation completed
 
-Would you like to perform learning [Y/n] y
+Would you like to perform learning [Y/n] 
 
 Gathering information required to perform learning
-	Enter observed data filepath (input):  ../test/data1/JE_network_dd.txt
+	Enter observed data filepath (input):  ../test/data1/JE_network_dd.txt 
 	Enter estimated parameters (output) filepath:  ../test/data1/estimated_parameters.txt
-Would you like to have a log be generated for monitoring progress. If yes the status will be outputted to screen as well. [Y/n]  
+	Would you like to have a log be generated for monitoring progress. If yes the status will be outputted to screen as well. [Y/n]  y
 	Enter max number of iterations for expectation maximization [default 400]: 
 	Enter the stop criteria threshold [default 1e-3]: 
 	Enter map flag (1 or 0) [default 1]: 
@@ -80,8 +80,11 @@ Running Learning
 
 Would you like to perform inference [Y/n] 
 
+Select yes if you would like to use a learnt factorgraph (estimated parameters from learning) file vs a logical factorgraph file [Y/n] 
+
 Gathering information required to perform inference
-	Enter posterior probabilities filepath (output):  ../test/data1/posterior_probabilities.txt
+	Enter observed data filepath (input):  ../test/data1/JE_network_dd.txt       
+	Enter posterior probabilities filepath (output):  ../test/data1/posterior_probabilities.txt 
 Running Inference
 	Posterior probabilities have been written to the following file: ../test/data1/posterior_probabilities.txt
 	Inference completed
