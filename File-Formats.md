@@ -21,6 +21,8 @@ Infection       dcar-1  1       1
 Injury  dcar-1  1       1  
 ...
 
+*Make sure to use tabs and to not have any extra lines within the file.
+
 
 ##Pathway File
 
