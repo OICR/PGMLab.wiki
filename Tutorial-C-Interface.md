@@ -10,21 +10,24 @@ In order to run the c interface you will first need to run the following command
     cd bin  
     ./generateHash  <filepath to your pairwise interaction file>  
     cd ../net  
-    make  
+    make
+    cd ..  
 
 Once the LibNet shared library has been created (net/lib/libnet.so on linux or net/lib/libnet.dynlib on OSX) the c interface should be made. 
 
-    cd c_interace (from the project's root directory
+    cd c_interace (from the project's root directory)
     make
+    cd ..
 
 ##Generating hash for new pathway
 
-In order to change the pathway you will need to run the following commands:
+In order to use a new pathway for the generateHash command:
 
     cd bin (from the project's root directory)
     ./generateHash <filepath to new pairwise iteration file>
     cd ../net
     make clean; make
+    cd ..
 
 ##C interface
 
