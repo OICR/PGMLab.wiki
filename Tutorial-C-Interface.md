@@ -2,6 +2,10 @@
 
 The C interface can be used to interact with the LibNet library through a terminal on either Linux or Mac OSX operating systems. 
 
+##Two ways to use the command line interface:
+1. The first way is to put the paths to both the input and output files into a configuration file, in the same format as the config/example.ini file, and then use flags to configure and to run the program. In order to learn more about the flags go to the bin folder and type ./libnet --help.  
+2. The second way is to use the interactive interface by typing the command ./libnet --interactive from the bin folder. This will guide you through the analysis by prompting you for the relevant information. In interactive mode all information is entered in by the user and no information is taken from configuration files. 
+
 ##Installation
 
 In order to run the c interface you will first need to run the following commands:
