@@ -31,6 +31,8 @@ In order to use a new pathway for the generateHash command:
     ./generateHash <filepath to new pairwise iteration file>
     cd ../net
     make clean; make
+    cd ../c_interface
+    make clean; make
     cd ..
 
 ##C interface
