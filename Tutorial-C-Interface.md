@@ -45,6 +45,7 @@ The main flags to set are "file-paths", "generate-factorgraph", "inference" and 
 
 ##Usage
 
+```
 libnet [-gil] [--interactive] [--file-paths=file-paths] [--inference-use-logical-factorgraph] [--number-of-states=<int>] [--em-max-iterations=<int>] [--training-samples=<int>] [--log-likelihood-change-limit=<double>] [--parameters-change-limit=<double>] [--logging-on] [--maximum-a-posteriori-estimation] [--help] [--version]
 
 ###Flag descriptions  
@@ -63,6 +64,7 @@ libnet [-gil] [--interactive] [--file-paths=file-paths] [--inference-use-logical
  --maximum-a-posteriori-estimation Use this flag to set the MAP flag to 0 (default 1)
  --help                    Display help and exit
  --version                 Display version information and exit
+```
 
 ####Example Commands
 
