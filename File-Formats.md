@@ -8,10 +8,12 @@ This file should contain an integer on the first line representing the number of
 
 The columns for the interactions should be:  
 
-Column 1: Name of parent node (incoming)  
-Column 2: Name of child node (outgoing)  
+Column 1: ID of parent node (incoming)  
+Column 2: ID of child node (outgoing)  
 Column 3: value (1 for positive association or -1 for negative association)  
 Column 4: logic (1 represents "and" 0 represents "or")  
+
+* The names of nodes can contain a-z A-Z and "_" characters. 
 
 ###Example
 
