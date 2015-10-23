@@ -1,4 +1,4 @@
-#C Interface
+#Command Line Interface
 
 The C interface can be used to interact with the LibNet library through a terminal on either Linux or Mac OSX operating systems. 
 
