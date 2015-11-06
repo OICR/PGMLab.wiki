@@ -11,30 +11,10 @@ The C interface can be used to interact with the LibNet library through a termin
 In order to run the c interface you will first need to run the following commands:
 
     make (from the project's root directory)  
-    cd bin  
-    ./generateHash  <filepath to your pairwise interaction file> (for this example you can choose ../test/data1/munin4_pairwise.txt)  
-    cd ../net  
-    make
-    cd ..  
-
+    
 Once the LibNet shared library has been created (net/lib/libnet.so on linux or net/lib/libnet.dynlib on OSX) the c interface should be made. 
 
-    cd cli (from the project's root directory)
-    make
-    cd ..
-
-##Generating hash for new pathway
-
-In order to use a new pathway for the generateHash command:
-
-    cd bin (from the project's root directory)
-    ./generateHash <filepath to new pairwise iteration file>
-    cd ../net
-    make clean; make
-    cd ../cli
-    make clean; make
-    cd ..
-
+    
 ##Command line  interface
 
 ###Flag based interface
