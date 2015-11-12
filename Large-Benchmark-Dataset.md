@@ -2,7 +2,7 @@
 
 ##Description
 
-This dataset has been provided by [bnlearn repository](http://www.bnlearn.com/bnrepository/) (an R package for Bayesian network learning and inference). This dataset is used for benchmarking the LibNet tool and to show the speed at which the tool can perform learning and inference on a typical large dataset. 
+This dataset has been provided by [bnlearn repository](http://www.bnlearn.com/bnrepository/) (an R package for Bayesian network learning and inference). This dataset is used for benchmarking the PGMLAB application and to show the speed at which the tool can perform learning and inference on a typical large dataset. 
 
 ###files
 
@@ -10,7 +10,7 @@ Large benchmark dataset can be found in the folder /test/large-network/
 
 ####Pairwise interaction File 
 
-The pairwise interaction file, munin4_pariwise.txt, should first be used to generate the hash for the LibNet tool. Once the hash has been generated the LibNet shared object should be generated (cd net; make clean; make; cd ..). At his point the pairwise interaction file can be use to create a logical factorgraph using either the R or C interface.
+The pairwise interaction file can be use to create a logical factorgraph using either the R or C interface. It is used to let the PGMLAB know which nodes to index when performing learning and inference as well. 
 
 ####Observed Data Files
 | Name                | Percent of Nodes Observed|
