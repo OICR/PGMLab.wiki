@@ -1,6 +1,6 @@
 #R Interface
 
-The R interface can be used to interact with the LibNet library through a terminal on either Linux or Mac OSX operating systems. 
+The R interface can be used to interact with the PGMLAB library through a terminal on either Linux or Mac OSX operating systems. 
 
 ##Installation
 
@@ -11,11 +11,11 @@ In order to run the c interface you will first need to run the following command
 
 ##R interface
 
-In order to go to run the package you will need to go to start from r_package (for OS X) and form r_package/libnetR for Linux and then type R or Rstudio (depending on which one you have installed / prefer.
+In order to go to run the package you will need to go to start from r_package (for OS X) and form r_package/pgmlabR for Linux and then type R or Rstudio (depending on which one you have installed / prefer.
 
 ### Load library in R
 
-    path = "<project_home>/r_package/libnetR/lib/libnetR.so"
+    path = "<project_home>/r_package/pgmlabR/lib/pgmlabR.so"
     dyn.load(path);
 
 ####Available functions:
