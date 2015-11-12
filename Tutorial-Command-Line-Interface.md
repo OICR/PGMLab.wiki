@@ -1,10 +1,12 @@
 #Command Line Interface
 
-The C interface can be used to interact with the LibNet library through a terminal on either Linux or Mac OSX operating systems. 
+The C interface can be used to interact with the PGMLAB application through a terminal on either Linux or Mac OSX operating systems. 
 
 ##Two ways to use the command line interface:
-1. The first way is to put the paths to both the input and output files into a configuration file, in the same format as the config/example.ini file, and then use flags to configure and to run the program. In order to learn more about the flags go to the bin folder and type ./libnet --help.  
-2. The second way is to use the interactive interface by typing the command ./libnet --interactive from the bin folder. This will guide you through the analysis by prompting you for the relevant information. In interactive mode all information is entered in by the user and no information is taken from configuration files. 
+1. The first way is to put the paths to both the input and output files into a configuration file, in the same format as the config/example.ini file, and then use flags to configure and to run the program. In order to learn more about the flags go to the bin folder and type "pgmlab --help".  
+2. The second way is to use the interactive interface by typing the command "pgmlab --interactive". This will guide you through the analysis by prompting you for the relevant information. In interactive mode all information is entered in by the user and no information is taken from configuration files. 
+
+* all command will need to be run from the bin directory if the user has not run "make install" from the root directory 
 
 ##Installation
 
@@ -12,21 +14,21 @@ In order to run the c interface you will first need to run the following command
 
     make (from the project's root directory)  
     
-Once the LibNet shared library has been created (net/lib/libnet.so on linux or net/lib/libnet.dynlib on OSX) the c interface should be made. 
+Once the PGMLAB shared library has been created (net/lib/libpgmlab.so on linux or net/lib/libpgmlab.dynlib on OSX) the c interface should be made. 
 
     
 ##Command line  interface
 
 ###Flag based interface
 
-    ./libnet --help  (to get a list of all the parameters you can set)
+    pgmlab --help  (to get a list of all the parameters you can set)
 
 The main flags to set are "file-paths", "generate-factorgraph", "inference" and "learning". The file-paths flag specifies a config file containing the file paths to both the input and output files. See the config/test-data1_0.5_0.7.ini file to see a configuration that has already been generated. 
 
 ##Usage
 
 ```
-libnet [-gil] [--interactive] [--file-paths=file-paths] [--inference-use-logical-factorgraph] [--number-of-states=<int>] [--em-max-iterations=<int>] [--training-samples=<int>] [--log-likelihood-change-limit=<double>] [--parameters-change-limit=<double>] [--logging-on] [--maximum-a-posteriori-estimation] [--help] [--version]
+pgmlab [-gil] [--interactive] [--file-paths=file-paths] [--inference-use-logical-factorgraph] [--number-of-states=<int>] [--em-max-iterations=<int>] [--training-samples=<int>] [--log-likelihood-change-limit=<double>] [--parameters-change-limit=<double>] [--logging-on] [--maximum-a-posteriori-estimation] [--help] [--version]
 
 ###Flag descriptions  
  -g, --generate-factorgraph Generate factor graph from reaction logic
@@ -50,7 +52,7 @@ libnet [-gil] [--interactive] [--file-paths=file-paths] [--inference-use-logical
 
 #####Generate Factor Graph
 
-    ./libnet --file-paths=../config/test-data1_0.9_0.9.ini --generate-factorgraph 
+    pgmlab --file-paths=../config/test-data1_0.9_0.9.ini --generate-factorgraph 
 
 #####Output
 
@@ -62,7 +64,7 @@ Generating factorgraph with:
 
 #####Generate Factor Graph
 
-    ./libnet --file-paths=../config/test-data1_0.9_0.9.ini --learning 
+    pgmlab --file-paths=../config/test-data1_0.9_0.9.ini --learning 
 
 #####Output
 
@@ -79,7 +81,7 @@ Running Learning with:
 
 #####Generate Factor Graph
 
-    ./libnet --file-paths=../config/test-data1_0.9_0.9.ini --inference 
+    pgmlab --file-paths=../config/test-data1_0.9_0.9.ini --inference 
 
 #####Output
 
@@ -92,7 +94,7 @@ Running Inference with:
 
 To use the interactive interface use the following command
 
-    ./libnet --interactive
+    pgmlab --interactive
 
 This command will perform all three major steps of the analysis with the files specified in the example.ini file.
 
