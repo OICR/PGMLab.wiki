@@ -71,9 +71,9 @@ Generating factorgraph with:
 	Factorgraph generation completed
 
 
-#####Generate Factor Graph
+#####Learning
 
-    pgmlab --pairwise-interaction-file=data/munin-dataset/munin4_pairwise.txt --logical-factorgraph-file=data/munin-dataset/logical_factorgraph.txt  --learning-observed-data-file=data/munin-dataset/estimated_parameters_0.9.txt --learning 
+    pgmlab --pairwise-interaction-file=data/munin-dataset/munin4_pairwise.txt --logical-factorgraph-file=data/munin-dataset/logical_factorgraph.txt  --learning-observed-data-file=data/munin-dataset/visibleSet_0.5.txt --learnt-factorgraph-file=data/munin-dataset/estimated_parameters_0.9.txt --learning 
 
 #####Output
 
@@ -88,9 +88,9 @@ Running Learning with:
 	Learning completed
 
 
-#####Generate Factor Graph
+#####Infernece
 
-    pgmlab --pairwise-interaction-file=data/munin-dataset/munin4_pairwise.txt --logical-factorgraph-file=data/munin-dataset/logical_factorgraph.txt  --inference-observed-data-file=data/munin-dataset/estimated_parameters_0.9.txt --posterior-probability-file=data/munin-dataset/posterior_probabilities_0.9_0.9.txt --inference 
+    pgmlab --pairwise-interaction-file=data/munin-dataset/munin4_pairwise.txt --logical-factorgraph-file=data/munin-dataset/logical_factorgraph.txt  --inference-observed-data-file=data/munin-dataset/visibleSet_0.5.txt estimated_parameters_0.9.txt --posterior-probability-file=data/munin-dataset/posterior_probabilities_0.9_0.9.txt --inference 
 
 #####Output
 
