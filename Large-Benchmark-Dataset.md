@@ -6,7 +6,7 @@ This dataset has been provided by [bnlearn repository](http://www.bnlearn.com/bn
 
 ###files
 
-Large benchmark dataset can be found in the folder /test/large-network/
+Large benchmark dataset can be found in the folder "data/munin-dataset/"
 
 ####Pairwise interaction File 
 
