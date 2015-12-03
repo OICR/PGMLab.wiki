@@ -1,13 +1,13 @@
 #Command Line Interface
 
-The C interface can be used to interact with the PGMLAB application through a terminal on either Linux or Mac OSX operating systems. 
+The C interface can be used to interact with the PGMLaB application through a terminal on either Linux or Mac OSX operating systems. 
 
 ##Three ways to use the command line interface:
-1. The first way is to use flags to configure and to run the program. In this way you will specify the files (pairwise interction file, observations, etc...), the desired actions (learning, inference, generate factorgraph) and modify parameters (number of iterations, number of states, etc...). In order to learn more about the flags go to the bin folder and type "pgmlab --help". 
+1. The first way is to use flags to configure and to run the program. In this way you will specify the files (pairwise interaction file, observations, etc...), the desired actions (learning, inference, generate factorgraph) and modify parameters (number of iterations, number of states, etc...). In order to learn more about the flags go to the bin folder and type "pgmlab --help". 
 
 2. The second way is to use the interactive interface by typing the command "pgmlab --interactive". This will guide you through the analysis by prompting you for the relevant information. In interactive mode all information is entered in by the user and no information is taken from configuration files. 
 
-3. Provide a directory with a specified folder structure and file naming. In this mode PGMLAB will automatically determine what is needing to be done and is able to do this on multiple networks in one command. To do this you will need to specify the flag "--data-dir=\<your-directory\>". For information on the folder structure see the instructions within the README file that comes with PGMLAB. 
+3. Provide a directory with a specified folder structure and file naming. In this mode PGMLaB will automatically determine what is needing to be done and is able to do this on multiple networks in one command. To do this you will need to specify the flag "--data-dir=\<your-directory\>". For information on the folder structure see the instructions within the README file that comes with PGMLaB. 
 
 * all command will need to be run from the bin directory if the user has not run "make install" from the root directory 
 
@@ -17,7 +17,7 @@ In order to run the c interface you will first need to run the following command
 
     make (from the project's root directory)  
     
-Once the PGMLAB shared library has been created (net/lib/libpgmlab.so on linux or net/lib/libpgmlab.dynlib on OSX) the c interface should be made. 
+Once the PGMLaB shared library has been created (net/lib/libpgmlab.so on linux or net/lib/libpgmlab.dynlib on OSX) the c interface should be made. 
 
     
 ##Command line  interface
