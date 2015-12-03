@@ -3,8 +3,10 @@
 The C interface can be used to interact with the PGMLAB application through a terminal on either Linux or Mac OSX operating systems. 
 
 ##Three ways to use the command line interface:
-1. The first way is to use flags to configure and to run the program. In this way you will specify the files (pairwise interction file, observations, etc...), the desired actions (learning, inference, generate factorgraph) and modify parameters (number of iterations, number of states, etc...). In order to learn more about the flags go to the bin folder and type "pgmlab --help".  
+1. The first way is to use flags to configure and to run the program. In this way you will specify the files (pairwise interction file, observations, etc...), the desired actions (learning, inference, generate factorgraph) and modify parameters (number of iterations, number of states, etc...). In order to learn more about the flags go to the bin folder and type "pgmlab --help". 
+
 2. The second way is to use the interactive interface by typing the command "pgmlab --interactive". This will guide you through the analysis by prompting you for the relevant information. In interactive mode all information is entered in by the user and no information is taken from configuration files. 
+
 3. Provide a directory with a specified folder structure and file naming. In this mode PGMLAB will automatically determine what is needing to be done and is able to do this on multiple networks in one command. To do this you will need to specify the flag "--data-dir=\<your-directory\>". For information on the folder structure see the instructions within the README file that comes with PGMLAB. 
 
 * all command will need to be run from the bin directory if the user has not run "make install" from the root directory 
@@ -59,19 +61,19 @@ pgmlab [-gli] [--interactive] [--data-dir=<string>] [--pairwise-interaction-file
 
 #####Generate Factor Graph
 
-    pgmlab --file-paths=../config/test-data1_0.9_0.9.ini --generate-factorgraph 
+    pgmlab --pairwise-interaction-file=data/munin-dataset/munin4_pairwise.txt --logical-factorgraph-file=data/munin-dataset/logical_factorgraph.txt --generate-factorgraph
 
 #####Output
 
 Generating factorgraph with:
 		number of states	2
-	Factorgragh has been printed out into the following file: ../munin-dataset/logical_factorgraph.txt
+	Factorgragh has been printed out into the following file: data/munin-dataset/logical_factorgraph.txt
 	Factorgraph generation completed
 
 
 #####Generate Factor Graph
 
-    pgmlab --file-paths=../config/test-data1_0.9_0.9.ini --learning 
+    pgmlab --pairwise-interaction-file=data/munin-dataset/munin4_pairwise.txt --logical-factorgraph-file=data/munin-dataset/logical_factorgraph.txt  --learning-observed-data-file=data/munin-dataset/estimated_parameters_0.9.txt --learning 
 
 #####Output
 
@@ -82,19 +84,19 @@ Running Learning with:
 		parameters change limit		0.001000
 		logging				off
 		MAP				on
-	Estimated Parameters (learnt factorgraph) have been written to: ../test/data1/estimated_parameters_0.9.txt
+	Estimated Parameters (learnt factorgraph) have been written to: data/munin-dataset/estimated_parameters_0.9.txt
 	Learning completed
 
 
 #####Generate Factor Graph
 
-    pgmlab --file-paths=../config/test-data1_0.9_0.9.ini --inference 
+    pgmlab --pairwise-interaction-file=data/munin-dataset/munin4_pairwise.txt --logical-factorgraph-file=data/munin-dataset/logical_factorgraph.txt  --inference-observed-data-file=data/munin-dataset/estimated_parameters_0.9.txt --posterior-probability-file=data/munin-dataset/posterior_probabilities_0.9_0.9.txt --inference 
 
 #####Output
 
 Running Inference with:
 		number of states	2
-	Posterior probabilities have been written to the following file: ../test/data1/posterior_probabilities_0.9_0.9.txt
+	Posterior probabilities have been written to the following file: data/munin-dataset/posterior_probabilities_0.9_0.9.txt
 	Inference completed
 
 ####Interactive mode
@@ -116,26 +118,26 @@ Starting Interactive Mode
 Would you like to generate a factorgraph from pairwise interactions [Y/n] y
 
 Gathering information required to generated the factorgraph file from pairwise interactions
-	Enter pairwise interaction filepath (input):  ../data/munin-dataset/munin4_pairwise.txt
-	Enter factorgraph filepath (output):  ../data/munin-dataset/logical_factorgraph.txt
+	Enter pairwise interaction filepath (input):  data/munin-dataset/munin4_pairwise.txt
+	Enter factorgraph filepath (output):  data/munin-dataset/logical_factorgraph.txt
 	Enter number of states [default 2]: 
 
-Generating a factorgraph from pairwise interactions:	../data/munin-dataset/logical_factorgraph.txt
-	Factorgragh has been output into the following factorgraph file: ../data/munin-dataset/logical_factorgraph.txt
+Generating a factorgraph from pairwise interactions: data/munin-dataset/logical_factorgraph.txt
+	Factorgragh has been output into the following factorgraph file: data/munin-dataset/logical_factorgraph.txt
 	Factorgraph generation completed
 
 Would you like to perform learning [Y/n] 
 
 Gathering information required to perform learning
-	Enter observed data filepath (input):  ../data/munin-dataset/visibleSet_0.9.txt
-	Enter estimated parameters filepath (output):  ../data/munin-dataset/estimated_parameters_0.9.txt
+	Enter observed data filepath (input):  data/munin-dataset/visibleSet_0.9.txt
+	Enter estimated parameters filepath (output):  data/munin-dataset/estimated_parameters_0.9.txt
 	Would you like to have a log be generated for monitoring progress. If yes a "file.log" will be generated. [Y/n]  
 	Enter max number of iterations for EM [default 400]: 
 	Enter the stop criteriion log likelihood change limit [default 1e-5]: 
 	Enter the stop criteriion parameters change limit [default 1e-3]: 
 	Enter map flag (1 or 0) [default 1]: 
 Running Learning
-	Estimated Parameters have been written to the following file: ../data/munin-dataset/estimated_parameters_0.9.txt
+	Estimated Parameters have been written to the following file: data/munin-dataset/estimated_parameters_0.9.txt
 	Learning completed
 
 Would you like to perform inference [Y/n] 
@@ -143,12 +145,12 @@ Would you like to perform inference [Y/n]
 Select yes if you would like to use a learnt factorgraph (estimated parameters from learning) file vs a logical factorgraph file [Y/n] n
 
 Gathering information required to perform inference
-	Enter factorgraph filepath (input):  ../data/munin-dataset/logical_factorgraph.txt
-	Enter observed data filepath (input):   ../data/munin-dataset/visibleSet_0.9.txt
-	Enter posterior probabilities filepath (output):  ../data/munin-dataset/posterior_probabilities_0.9_0.9.txt
+	Enter factorgraph filepath (input):  data/munin-dataset/logical_factorgraph.txt
+	Enter observed data filepath (input):   data/munin-dataset/visibleSet_0.9.txt
+	Enter posterior probabilities filepath (output):  data/munin-dataset/posterior_probabilities_0.9_0.9.txt
 	Enter number of states [default 2]: 
 Running Inference
-	Posterior probabilities have been written to the following file: ../data/munin-dataset/posterior_probabilities_0.9_0.9.txt
+	Posterior probabilities have been written to the following file: data/munin-dataset/posterior_probabilities_0.9_0.9.txt
 	Inference completed
 
 Analysis Complete
