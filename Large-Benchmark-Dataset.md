@@ -2,7 +2,7 @@
 
 ##Description
 
-This dataset has been provided by [bnlearn repository](http://www.bnlearn.com/bnrepository/) (an R package for Bayesian network learning and inference). This dataset is used for benchmarking the PGMLAB application and to show the speed at which the tool can perform learning and inference on a typical large dataset. 
+This dataset has been provided by [bnlearn repository](http://www.bnlearn.com/bnrepository/) (an R package for Bayesian network learning and inference). This dataset is used for benchmarking the PGMLaB application and to show the speed at which the tool can perform learning and inference on a typical large dataset. 
 
 ###files
 
@@ -10,7 +10,7 @@ Large benchmark dataset can be found in the folder "data/munin-dataset/"
 
 ####Pairwise interaction File 
 
-The pairwise interaction file can be use to create a logical factorgraph using either the R or C interface. It is used to let the PGMLAB know which nodes to index when performing learning and inference as well. 
+The pairwise interaction file can be use to create a logical factorgraph using either the R or C interface. It is used to let the PGMLaB know which nodes to index when performing learning and inference as well. 
 
 ####Observed Data Files
 | Name                | Percent of Nodes Observed|
