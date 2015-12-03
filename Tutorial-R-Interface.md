@@ -1,6 +1,6 @@
 #R Interface
 
-The R interface can be used to interact with the PGMLAB library through a terminal on either Linux or Mac OSX operating systems. 
+The R interface can be used to interact with the PGMLaB library through a terminal on either Linux or Mac OSX operating systems. 
 
 ##Installation
 
