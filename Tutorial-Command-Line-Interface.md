@@ -1,13 +1,13 @@
 #Command Line Interface
 
-The C interface can be used to interact with the PGMLaB application through a terminal on either Linux or Mac OSX operating systems. 
+The C interface can be used to interact with the PGMLab application through a terminal on either Linux or Mac OSX operating systems. 
 
 ##Three ways to use the command line interface:
 1. The first way is to use flags to configure and to run the program. In this way you will specify the files (pairwise interaction file, observations, etc...), the desired actions (learning, inference, generate factorgraph) and modify parameters (number of iterations, number of states, etc...). In order to learn more about the flags go to the bin folder and type "pgmlab --help". 
 
 2. The second way is to use the interactive interface by typing the command "pgmlab --interactive". This will guide you through the analysis by prompting you for the relevant information. In interactive mode all information is entered in by the user and no information is taken from configuration files. 
 
-3. Provide a directory with a specified folder structure and file naming. In this mode PGMLaB will automatically determine what is needing to be done and is able to do this on multiple networks in one command. To do this you will need to specify the flag "--data-dir=\<your-directory\>". For information on the folder structure see the instructions within the README file that comes with PGMLaB. 
+3. Provide a directory with a specified folder structure and file naming. In this mode PGMLab will automatically determine what is needing to be done and is able to do this on multiple networks in one command. To do this you will need to specify the flag "--data-dir=\<your-directory\>". For information on the folder structure see the instructions within the README file that comes with PGMLab. 
 
 * all command will need to be run from the bin directory if the user has not run "make install" from the root directory 
 
@@ -17,7 +17,7 @@ In order to run the c interface you will first need to run the following command
 
     make (from the project's root directory)  
     
-Once the PGMLaB shared library has been created (net/lib/libpgmlab.so on linux or net/lib/libpgmlab.dynlib on OSX) the c interface should be made. 
+Once the PGMLab shared library has been created (net/lib/libpgmlab.so on linux or net/lib/libpgmlab.dynlib on OSX) the c interface should be made. 
 
     
 ##Command line  interface
@@ -133,8 +133,8 @@ Gathering information required to perform learning
 	Enter estimated parameters filepath (output):  data/munin-dataset/estimated_parameters_0.9.txt
 	Would you like to have a log be generated for monitoring progress. If yes a "file.log" will be generated. [Y/n]  
 	Enter max number of iterations for EM [default 400]: 
-	Enter the stop criteriion log likelihood change limit [default 1e-5]: 
-	Enter the stop criteriion parameters change limit [default 1e-3]: 
+	Enter the stop criterion log likelihood change limit [default 1e-5]: 
+	Enter the stop criterion parameters change limit [default 1e-3]: 
 	Enter map flag (1 or 0) [default 1]: 
 Running Learning
 	Estimated Parameters have been written to the following file: data/munin-dataset/estimated_parameters_0.9.txt
