@@ -91,7 +91,7 @@ Running Learning with:
 
 #####Infernece
 
-    pgmlab --pairwise-interaction-file=data/munin-dataset/munin4_pairwise.txt --logical-factorgraph-file=data/munin-dataset/logical_factorgraph.txt  --inference-observed-data-file=data/munin-dataset/visibleSet_0.5.txt estimated_parameters_0.9.txt --posterior-probability-file=data/munin-dataset/posterior_probabilities_0.9_0.9.txt --inference 
+    pgmlab --pairwise-interaction-file=data/munin-dataset/munin4_pairwise.txt --inference-factorgraph-file=data/munin-dataset/estimated_parameters_0.9.txt --inference-observed-data-file=data/munin-dataset/visibleSet_0.9.txt --posterior-probability-file=data/munin-dataset/posterior_probabilities_0.9_0.9.txt --inference 
 
 #####Output
 
