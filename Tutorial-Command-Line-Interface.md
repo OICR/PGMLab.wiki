@@ -13,11 +13,11 @@ The C interface can be used to interact with the PGMLab application through a te
 
 ##Installation
 
-In order to run the c interface you will first need to run the following commands:
+In order to run the C interface you will first need to run the following commands:
 
     make (from the project's root directory)  
     
-Once the PGMLab shared library has been created (net/lib/libpgmlab.so on linux or net/lib/libpgmlab.dynlib on OSX) the c interface should be made. 
+Once the PGMLab shared library has been created (net/lib/libpgmlab.so on linux or net/lib/libpgmlab.dynlib on OSX) the C interface should be made. 
 
     
 ##Command line  interface
