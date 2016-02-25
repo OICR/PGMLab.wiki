@@ -74,7 +74,7 @@ Generating factorgraph with:
 
 #####Learning
 
-    pgmlab --pairwise-interaction-file=data/munin-dataset/munin4_pairwise.txt --logical-factorgraph-file=data/munin-dataset/logical_factorgraph.txt  --learning-observed-data-file=data/munin-dataset/visibleSet_0.5.txt --estimated-parameters-file=data/munin-dataset/estimated_parameters_0.9.txt --learning 
+    pgmlab --pairwise-interaction-file=data/munin-dataset/munin4_pairwise.txt --logical-factorgraph-file=data/munin-dataset/logical_factorgraph.txt  --learning-observed-data-file=data/munin-dataset/visibleSet_0.9.txt --estimated-parameters-file=data/munin-dataset/estimated_parameters_0.9.txt --learning 
 
 #####Output
 
