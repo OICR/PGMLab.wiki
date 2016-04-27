@@ -3,7 +3,7 @@ Feel free explore our tutorials and wiki pages on the PGMLab tool.
 #Authors 
 
     Adam Wright  
-    Hossein Radfar  
+    Martin H. Radfar  
 
 #Contact
 
