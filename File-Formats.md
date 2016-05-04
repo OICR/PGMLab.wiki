@@ -31,15 +31,12 @@ Injury  dcar-1  1       1
 ###Format
 First line of the file should contain an integer representing the number of nodes
 
-This should be followed by a section for each of the nodes
+This should be followed by a section for each of the nodes. The lines for each section should be:
 
-The first line of a section should be an integer representing the number of node for that interact with that node including the node itself.
-
-the second line should contain a space separated list of the node names, where the last name is the name of the node the section is representing.
-
-The third line should contain a space separated list of the number of states for each of the nodes in the second line of the section. 
-
-The remaining lines should contain information on the probability of the combination of nodes being in each possible state
+Line 1: Integer representing the number of input (parent) nodes that interact with that node including the node itself
+Line 2: Space separated list of the node names, the first is the name of the node the section is representing
+Line 3: Space separated list of the number of states for each of the respective nodes in line 2 of the section
+Line 4+: The remaining lines should contain information on the probability of the combination of nodes being in each possible state
 
 | ID | Node 1 State | Node 2 State | Probability |
 |----|---------------|--------------|-------------|
