@@ -8,11 +8,11 @@ This dataset has been provided by [bnlearn repository](http://www.bnlearn.com/bn
 
 Large benchmark dataset can be found in the folder "data/munin-dataset/"
 
-####Pairwise interaction File 
+####Pairwise interaction file 
 
 The pairwise interaction file can be use to create a logical factorgraph using either the R or C interface. It is used to let the PGMLab know which nodes to index when performing learning and inference as well. 
 
-####Observed Data Files
+####Observed Data files
 | Name                | Percent of Nodes Observed|
 |---------------------------|--------------|
 | visibleSet_0.5.txt | 50% | 
