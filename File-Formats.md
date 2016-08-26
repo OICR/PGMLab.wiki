@@ -1,9 +1,7 @@
 #File Formats
 
-##Pairwise Interaction
-
-###Format
-
+##Pairwise Interaction  
+###Format  
 This file should contain an integer on the first line representing the number of interations. The second line should be blank. This should be followed by a tab delimited line for each one of the interactions. 
 
 The columns for the interactions should be:  
@@ -14,16 +12,14 @@ Column 3: value (1 for positive association or -1 for negative association)
 Column 4: logic (1 represents "and" 0 represents "or")  
 
 * The names of nodes can contain a-z A-Z and "_" characters. 
+* Make sure to use tabs and to not have any extra lines within the file.
 
 ###Example
-
 52  
 
 Infection       dcar-1  1       1  
 Injury  dcar-1  1       1  
 ...
-
-*Make sure to use tabs and to not have any extra lines within the file.
 
 
 ##Pathway File
@@ -54,7 +50,7 @@ Line 4+: The remaining lines should contain information on the probability of th
 
 The format general principals should be used to create the final part of the section. This part contains one line for each line of the table, where only the id and probability fields, separated by a space, are placed in the file. The same approach should be used for when generating this part of each section when the number of nodes and states differ from the one in the previous table. 
 
-###Example (First section of example file)
+###Example (first section of example file)
 42
 
 2  
@@ -71,15 +67,12 @@ daf-16 daf-2
 6 0.999500  
 7 0.000500  
 8 0.000500  
+...
 
 ##Observation File
-
 ###Format
-
-The first line has an integer representing the number of observations. This should be followed by a section for each of the observations. Each section should start with an integer on the first line representing the number of nodes observed. This should be followed by a line for each nodes. These lines should be in the format "name tab state". 
-
+The first line has an integer representing the number of observations. This should be followed by a section for each of the observations. Each section should start with an integer on the first line representing the number of nodes observed. This should be followed by a line for each nodes. These lines should be in the format "name tab state".  
 ###Example
-
 4  
 2  
 dbl-1   1  
@@ -95,14 +88,23 @@ sma-3   1
 3  
 wnk-1   1  
 sta-2   1  
-daf-4   1  
+daf-4   1 
+...
 
-#Estimated Parameters
+##Estimated Parameters  
+###Format  
+Same format as the factorgraph files.
 
-In the same format as the factorgraph files
-
-#Posterior Probabilities
- 
-This file contains two tab delimited columns: column one being the name of the node and column two being the nodes probability.
-
-
+##Posterior Probabilities  
+###Format
+This file contains two tab delimited columns.  
+Column 1: node name  
+Column 2: node probability for state
+###Example (for 3 states)
+dbl-1   0.2500  
+dbl-1   0.5000  
+dbl-1   0.2500  
+plc-3   0.0001  
+plc-3   0.0001  
+plc-3   0.9998  
+...
