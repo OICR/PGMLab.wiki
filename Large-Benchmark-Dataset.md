@@ -4,7 +4,7 @@
 
 This dataset has been provided by [bnlearn repository](http://www.bnlearn.com/bnrepository/) (an R package for Bayesian network learning and inference). This dataset is used for benchmarking the PGMLab application and to show the speed at which the tool can perform learning and inference on a typical large dataset. 
 
-###files
+###Files
 
 Large benchmark dataset can be found in the folder "data/munin-dataset/"
 
@@ -21,8 +21,8 @@ The pairwise interaction file can be use to create a logical factorgraph using e
 
 ####Generating Learnt Factorgraph file - Learning (estimated parameters)
 
-In order to generate a learnt factorgraph you will need to use the logical factorgraph, that you created from the pairwise interaction file, in combination with one of the three observed data files. 
+In order to generate a learnt factorgraph you will need to use the logical factorgraph that you created from the pairwise interaction file, in combination with one of the three observed data files. 
 
-####Generating Posterior probabilities - Inference
+####Generating Posterior probabilities file - Inference
 
 When generating the posterior probabilities you can either use a logical or learnt factorgraph in combination with one of the three observation files. 
