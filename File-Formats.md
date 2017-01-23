@@ -9,7 +9,7 @@ The columns for the interactions should be:
 Column 1: ID of parent node (incoming)  
 Column 2: ID of child node (outgoing)  
 Column 3: value (1 for positive association or -1 for negative association)  
-Column 4: logic (1 represents "and" 0 represents "or")  
+Column 4: logic (0 represents "and" 1 represents "or")  
 
 * The names of nodes can contain a-z A-Z and "_" characters. 
 * Make sure to use tabs and to not have any extra lines within the file.
