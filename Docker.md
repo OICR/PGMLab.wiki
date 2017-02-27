@@ -13,3 +13,5 @@ docker build -t pgmlab - < Dockerfile
 ```bash
 docker run -it pgmlab /bin/bash
 ```
+
+Then follow instructions from [Tutorial](https://github.com/OICR/PGMLab/wiki/Tutorial-Command-Line-Interface)
