@@ -8,4 +8,8 @@ https://docs.docker.com/engine/getstarted/step_one/
 docker build -t pgmlab - < Dockerfile
 ```
 
+##Run commands in container
 
+```bash
+docker run -it pgmlab /bin/bash
+```
